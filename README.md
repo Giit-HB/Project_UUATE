@@ -3,11 +3,11 @@
 A battery-powered 40 kHz parametric directional audio hardware system that projects focused, audible sound beams to a targeted zone using an ultrasonic transducer array.
 
 <p align="center">
-<img src="Hardware.png" alt="Prototype Overview" width="100">
+<img src="Hardware.png" alt="Prototype Overview" width="500">
 </p> 
 
 <p align="center">
-<img src="CAD Diagram with Dual Perspectives.png" alt="Prototype Overview" width="500">
+<img src="CAD Diagram with Dual Perspectives.png" alt="Prototype Overview" width="1000">
 </p>
 
 
