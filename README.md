@@ -16,11 +16,11 @@ Traditional loudspeakers disperse sound in all directions, causing noise spill i
 * **Tools & Simulation:**  ___
 
 ## Documentation & Deliverables
-* 📄 **Project Thesis (PDF)(THESIS_UUATE.pdf)** — Complete design methodology, hardware architecture, and experimental results.
-* 📑 **Research Paper (PDF)(Research_Paper_UUATE.pdf)** — Technical paper detailing system implementation and acoustic performance.
-* 🖼️ **Project Poster (PDF)(Poster_UUATE.pdf)** — Visual summary of the project.
-* 🛠️ **Hardware & Schematics()** — Circuit diagrams, PCB layouts, and Bill of Materials.
-* 💻 **Firmware / Code](code/)** — Microcontroller source code and simulation files.
+* 📄 **[Project Thesis (PDF)](THESIS_UUATE.pdf)** — Complete design methodology, hardware architecture, and experimental results.
+* 📑 **[Research Paper (PDF)](Research_Paper_UUATE.pdf)** — Technical paper detailing system implementation and acoustic performance.
+* 🖼️ **[Project Poster (PDF)](Poster_UUATE.pdf)** — Visual summary of the project.
+* 🛠️ **[Schematics](CKT_DAIGRAM_UUATE.jpg)** — Circuit diagrams, PCB layouts, and Bill of Materials.
+* 💻 **[Firmware / Code]()** — __
 
 ## Intellectual Property & Publications
 * **Patent:** *UUATE- Ultrasonic Unidirectional Array Transmission Engine*
