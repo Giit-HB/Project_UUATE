@@ -2,7 +2,7 @@
 
 A battery-powered 40 kHz parametric directional audio hardware system that projects focused, audible sound beams to a targeted zone using an ultrasonic transducer array.
 
-<img src="media/Hardware.png" alt="Prototype Overview" width="500">
+<img src="Hardware.png" alt="Prototype Overview" width="500">
 
 ## Project Overview
 Traditional loudspeakers disperse sound in all directions, causing noise spill in shared environments. **UUATE** uses parametric array principles—modulating audible audio onto a 40 kHz ultrasonic carrier wave—so sound demodulates in the air only along a narrow, directional beam.
