@@ -38,5 +38,5 @@ Traditional loudspeakers disperse sound in all directions, causing noise spill i
 ## Team Members
 * **DIVY BARBDE** — [https://github.com/Giit-HB]
 * **ROHAN SAHARE** — [https://github.com/HyperFormia/]
-* **SHASHANK CHAURE** 
+* **SHASHANK CHAURE**  — [https://github.com/Shashank-GitH]
 * **PREMENDRASINGH PATIL** 
